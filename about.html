@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Alex Rivera — a full-stack developer with 8 years of experience building accessible, performant web products." />
+  <meta name="author" content="Alex Rivera" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://alexrivera.dev/about.html" />
+  <meta property="og:title" content="About — Alex Rivera" />
+  <meta property="og:description" content="8 years building accessible, performant web products. Based in San Francisco." />
+
+  <link rel="canonical" href="https://alexrivera.dev/about.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <title>About — Alex Rivera</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <a href="index.html" class="logo" aria-label="Alex Rivera — home">
+        <span aria-hidden="true" class="logo-mark">AR</span>
+        <span class="logo-name">Alex Rivera</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation" id="primary-nav">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- Page hero -->
+    <section class="page-hero" aria-labelledby="about-heading">
+      <div class="container">
+        <p class="eyebrow">About me</p>
+        <h1 id="about-heading">Developer.<br /><em>Accessibility advocate.</em><br />Occasional baker.</h1>
+      </div>
+    </section>
+
+    <!-- Bio -->
+    <section class="bio-section" aria-labelledby="bio-heading">
+      <div class="container bio-grid">
+        <div class="bio-portrait" role="img" aria-label="Portrait illustration of Alex Rivera">
+          <div class="portrait-placeholder" aria-hidden="true">
+            <svg viewBox="0 0 240 280" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+              <rect width="240" height="280" rx="4" fill="var(--clr-surface)" />
+              <circle cx="120" cy="100" r="52" fill="var(--clr-accent-subtle)" />
+              <ellipse cx="120" cy="220" rx="72" ry="52" fill="var(--clr-accent-subtle)" />
+              <circle cx="120" cy="96" r="36" fill="var(--clr-accent)" opacity="0.25" />
+              <text x="120" y="106" text-anchor="middle" font-family="DM Serif Display" font-size="40" fill="var(--clr-accent)">AR</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="bio-text">
+          <h2 id="bio-heading" class="sr-only">Biography</h2>
+          <p class="bio-lead">
+            I'm Alex — a full-stack developer based in San Francisco with eight years of
+            experience shipping products used by millions of people.
+          </p>
+          <p>
+            My work sits at the intersection of engineering rigour and inclusive design.
+            I believe that accessibility isn't a checklist item: it's the baseline from which
+            good software is built. If it doesn't work for everyone, it isn't done.
+          </p>
+          <p>
+            Before going independent, I led front-end architecture at two VC-backed startups
+            and spent three years at a digital agency where I first got serious about
+            standards-compliant, semantic HTML.
+          </p>
+          <p>
+            Outside of code I'm a sourdough obsessive, an amateur mycologist, and a
+            reluctant but committed cyclist.
+          </p>
+          <a href="contact.html" class="btn btn--primary">Work with me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading">What I work with</h2>
+        <div class="skills-grid" role="list" aria-label="Technical skills grouped by category">
+
+          <article class="skill-group" role="listitem" aria-labelledby="skill-frontend">
+            <h3 id="skill-frontend">Front-end</h3>
+            <ul role="list" aria-label="Front-end technologies">
+              <li>React &amp; Next.js</li>
+              <li>TypeScript</li>
+              <li>Semantic HTML5</li>
+              <li>CSS / PostCSS</li>
+              <li>WCAG 2.2 AA/AAA</li>
+              <li>Web Animations API</li>
+            </ul>
+          </article>
+
+          <article class="skill-group" role="listitem" aria-labelledby="skill-backend">
+            <h3 id="skill-backend">Back-end</h3>
+            <ul role="list" aria-label="Back-end technologies">
+              <li>Node.js / Express</li>
+              <li>PostgreSQL &amp; Redis</li>
+              <li>GraphQL / REST</li>
+              <li>Prisma ORM</li>
+              <li>AWS &amp; Vercel</li>
+              <li>Docker</li>
+            </ul>
+          </article>
+
+          <article class="skill-group" role="listitem" aria-labelledby="skill-process">
+            <h3 id="skill-process">Process</h3>
+            <ul role="list" aria-label="Process and tooling skills">
+              <li>Lighthouse auditing</li>
+              <li>axe-core / NVDA testing</li>
+              <li>Design systems</li>
+              <li>CI/CD pipelines</li>
+              <li>Agile &amp; Shape Up</li>
+              <li>Technical writing</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline-section" aria-labelledby="timeline-heading">
+      <div class="container">
+        <h2 id="timeline-heading">Experience</h2>
+        <ol class="timeline" role="list" aria-label="Career timeline in reverse chronological order">
+
+          <li class="timeline-item">
+            <article aria-labelledby="job-1">
+              <header class="timeline-header">
+                <h3 id="job-1">Independent Consultant</h3>
+                <time datetime="2022">2022 — Present</time>
+              </header>
+              <p>
+                Working with funded startups and agencies to ship fast, accessible
+                web products. Recent clients in fintech, climate tech, and SaaS.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item">
+            <article aria-labelledby="job-2">
+              <header class="timeline-header">
+                <h3 id="job-2">Senior Front-End Engineer — Beacon Health</h3>
+                <time datetime="2020">2020 — 2022</time>
+              </header>
+              <p>
+                Led front-end architecture of a mental health platform used by
+                hospital networks. Championed accessibility standards that shaped
+                the company's engineering handbook.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item">
+            <article aria-labelledby="job-3">
+              <header class="timeline-header">
+                <h3 id="job-3">Full-Stack Developer — Studio Volta</h3>
+                <time datetime="2017">2017 — 2020</time>
+              </header>
+              <p>
+                Delivered 30+ client projects across e-commerce, editorial, and
+                marketing. Developed the agency's internal component library.
+              </p>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="year"></span> Alex Rivera. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <ul role="list" class="footer-nav">
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://github.com/alexrivera" rel="noopener noreferrer" target="_blank" aria-label="GitHub profile (opens in new tab)">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/alexrivera" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn profile (opens in new tab)">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

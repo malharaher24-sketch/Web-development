@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Rivera — Full-Stack Developer specialising in accessible, performant web experiences. Based in San Francisco." />
+  <meta name="keywords" content="full-stack developer, web accessibility, React, Node.js, portfolio, San Francisco" />
+  <meta name="author" content="Alex Rivera" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alexrivera.dev/" />
+  <meta property="og:title" content="Alex Rivera — Full-Stack Developer" />
+  <meta property="og:description" content="Building accessible, performant web experiences that work for everyone." />
+  <meta property="og:image" content="https://alexrivera.dev/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@alexrivera_dev" />
+  <meta name="twitter:title" content="Alex Rivera — Full-Stack Developer" />
+  <meta name="twitter:description" content="Building accessible, performant web experiences that work for everyone." />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://alexrivera.dev/" />
+
+  <!-- Preconnect fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <title>Alex Rivera — Full-Stack Developer</title>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- JSON-LD structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alex Rivera",
+    "url": "https://alexrivera.dev",
+    "jobTitle": "Full-Stack Developer",
+    "description": "Building accessible, performant web experiences.",
+    "sameAs": [
+      "https://github.com/alexrivera",
+      "https://linkedin.com/in/alexrivera"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Skip navigation link for keyboard / screen reader users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ─── SITE HEADER ─── -->
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <a href="index.html" class="logo" aria-label="Alex Rivera — home">
+        <span aria-hidden="true" class="logo-mark">AR</span>
+        <span class="logo-name">Alex Rivera</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation" id="primary-nav">
+        <ul role="list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+      >
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ─── MAIN CONTENT ─── -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow" aria-hidden="true">Full-Stack Developer</p>
+          <h1 id="hero-heading">
+            I build the web<br />
+            <em>for everyone.</em>
+          </h1>
+          <p class="hero-sub">
+            Accessible interfaces, clean architecture, and obsessive attention
+            to the details users feel but never notice.
+          </p>
+          <div class="hero-cta" role="group" aria-label="Primary actions">
+            <a href="work.html" class="btn btn--primary">See my work</a>
+            <a href="contact.html" class="btn btn--ghost">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-badge" aria-hidden="true">
+          <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <circle cx="90" cy="90" r="88" stroke="var(--clr-accent)" stroke-width="1.5" stroke-dasharray="4 6" />
+            <text font-family="DM Mono, monospace" font-size="11.5" fill="var(--clr-accent)" letter-spacing="3">
+              <textPath href="#circle-path">Available for work · San Francisco · 2025 · </textPath>
+            </text>
+            <defs>
+              <path id="circle-path" d="M 90,90 m -70,0 a 70,70 0 1,1 140,0 a 70,70 0 1,1 -140,0" />
+            </defs>
+            <text x="90" y="84" text-anchor="middle" font-family="DM Serif Display, serif" font-size="28" fill="var(--clr-fg)">
+              ✦
+            </text>
+            <text x="90" y="106" text-anchor="middle" font-family="DM Mono, monospace" font-size="10" fill="var(--clr-muted)">
+              open to
+            </text>
+            <text x="90" y="118" text-anchor="middle" font-family="DM Mono, monospace" font-size="10" fill="var(--clr-muted)">
+              projects
+            </text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats strip -->
+    <section class="stats-strip" aria-label="Career highlights">
+      <div class="container stats-inner">
+        <dl class="stats-list">
+          <div class="stat">
+            <dt class="stat-label">Years experience</dt>
+            <dd class="stat-value">8+</dd>
+          </div>
+          <div class="stat" aria-hidden="true" class="divider-dot">·</div>
+          <div class="stat">
+            <dt class="stat-label">Projects shipped</dt>
+            <dd class="stat-value">60+</dd>
+          </div>
+          <div class="stat" aria-hidden="true">·</div>
+          <div class="stat">
+            <dt class="stat-label">Lighthouse scores</dt>
+            <dd class="stat-value">100</dd>
+          </div>
+          <div class="stat" aria-hidden="true">·</div>
+          <div class="stat">
+            <dt class="stat-label">Open-source contributors</dt>
+            <dd class="stat-value">3k+</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Featured work preview -->
+    <section class="work-preview" aria-labelledby="work-preview-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="work-preview-heading">Selected work</h2>
+          <a href="work.html" class="section-link" aria-label="View all projects">All projects →</a>
+        </header>
+
+        <ol class="project-list" role="list" aria-label="Featured projects">
+
+          <li class="project-card">
+            <article aria-labelledby="proj-1-title">
+              <div class="project-meta">
+                <span class="project-tag">SaaS · 2024</span>
+              </div>
+              <h3 id="proj-1-title" class="project-title">
+                <a href="work.html#finclear">FinClear Dashboard</a>
+              </h3>
+              <p class="project-desc">
+                Real-time financial data platform serving 40k daily active users.
+                Built with React, WebSockets, and a rigorous WCAG 2.2 AA audit.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used" role="list">
+                <li>React</li><li>Node.js</li><li>PostgreSQL</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="project-card">
+            <article aria-labelledby="proj-2-title">
+              <div class="project-meta">
+                <span class="project-tag">Open Source · 2023</span>
+              </div>
+              <h3 id="proj-2-title" class="project-title">
+                <a href="work.html#aria-kit">aria-kit</a>
+              </h3>
+              <p class="project-desc">
+                Headless, fully accessible UI primitives for React with
+                zero-dependency core. 4.2k GitHub stars and counting.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used" role="list">
+                <li>TypeScript</li><li>React</li><li>Rollup</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="project-card">
+            <article aria-labelledby="proj-3-title">
+              <div class="project-meta">
+                <span class="project-tag">E-commerce · 2023</span>
+              </div>
+              <h3 id="proj-3-title" class="project-title">
+                <a href="work.html#terroir">Terroir Shop</a>
+              </h3>
+              <p class="project-desc">
+                Boutique wine retailer reimagined with a Jamstack stack.
+                Page-speed score went from 41 to 98 post-rebuild.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used" role="list">
+                <li>Next.js</li><li>Shopify</li><li>Sanity</li>
+              </ul>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="testimonial-section" aria-labelledby="testimonial-heading">
+      <div class="container testimonial-inner">
+        <h2 id="testimonial-heading" class="sr-only">What clients say</h2>
+        <figure>
+          <blockquote>
+            <p>
+              "Alex shipped a product that our entire user base could actually use —
+              including the customers we never thought to design for. That changed
+              how our whole team thinks about accessibility."
+            </p>
+          </blockquote>
+          <figcaption>
+            <strong>Priya Nair</strong>
+            <span class="figcaption-role">, CPO at FinClear</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── SITE FOOTER ─── -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="year"></span> Alex Rivera. All rights reserved.
+      </p>
+      <nav aria-label="Footer navigation">
+        <ul role="list" class="footer-nav">
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="https://github.com/alexrivera" rel="noopener noreferrer" target="_blank"
+               aria-label="GitHub profile (opens in new tab)">GitHub</a>
+          </li>
+          <li>
+            <a href="https://linkedin.com/in/alexrivera" rel="noopener noreferrer" target="_blank"
+               aria-label="LinkedIn profile (opens in new tab)">LinkedIn</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

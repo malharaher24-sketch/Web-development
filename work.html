@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Selected projects by Alex Rivera — full-stack developer specialising in accessibility and performance." />
+  <meta name="author" content="Alex Rivera" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alexrivera.dev/work.html" />
+  <meta property="og:title" content="Work — Alex Rivera" />
+  <meta property="og:description" content="Projects in fintech, open-source, and e-commerce." />
+
+  <link rel="canonical" href="https://alexrivera.dev/work.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <title>Work — Alex Rivera</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <a href="index.html" class="logo" aria-label="Alex Rivera — home">
+        <span aria-hidden="true" class="logo-mark">AR</span>
+        <span class="logo-name">Alex Rivera</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation" id="primary-nav">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html" aria-current="page">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-hero" aria-labelledby="work-heading">
+      <div class="container">
+        <p class="eyebrow">Portfolio</p>
+        <h1 id="work-heading">Things I've<br /><em>built &amp; shipped.</em></h1>
+      </div>
+    </section>
+
+    <!-- Filter controls -->
+    <section class="filter-section" aria-labelledby="filter-label">
+      <div class="container">
+        <fieldset class="filter-fieldset">
+          <legend id="filter-label" class="filter-legend">Filter projects by type</legend>
+          <div class="filter-group" role="group">
+            <button class="filter-btn filter-btn--active" aria-pressed="true" data-filter="all">All</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="saas">SaaS</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="open-source">Open source</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="ecommerce">E-commerce</button>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <!-- Project list -->
+    <section class="projects-section" aria-labelledby="projects-list-heading">
+      <div class="container">
+        <h2 id="projects-list-heading" class="sr-only">All projects</h2>
+
+        <ol class="project-list project-list--full" role="list" aria-label="All projects" aria-live="polite">
+
+          <li class="project-card project-card--full" id="finclear" data-category="saas">
+            <article aria-labelledby="proj-fc-title">
+              <div class="project-visual" aria-hidden="true" style="--card-hue: 220deg;">
+                <div class="project-visual-inner">FC</div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-tag">SaaS</span>
+                  <time datetime="2024">2024</time>
+                </div>
+                <h3 id="proj-fc-title" class="project-title">FinClear Dashboard</h3>
+                <p>
+                  Real-time financial data platform serving 40k daily active users across
+                  web and iOS. Rebuilt front-end architecture from CRA to Vite + React 18
+                  concurrent features, cutting bundle size by 62%.
+                </p>
+                <p>
+                  Conducted comprehensive WCAG 2.2 AA audit and remediation, including
+                  custom chart components with full keyboard navigation and ARIA live regions
+                  for streaming data updates.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used" role="list">
+                  <li>React 18</li><li>TypeScript</li><li>Node.js</li>
+                  <li>WebSockets</li><li>PostgreSQL</li><li>AWS</li>
+                </ul>
+                <a href="https://finclear.example.com" class="btn btn--ghost btn--sm"
+                   rel="noopener noreferrer" target="_blank"
+                   aria-label="View FinClear Dashboard case study (opens in new tab)">
+                  Case study →
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li class="project-card project-card--full" id="aria-kit" data-category="open-source">
+            <article aria-labelledby="proj-ak-title">
+              <div class="project-visual" aria-hidden="true" style="--card-hue: 155deg;">
+                <div class="project-visual-inner">ak</div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-tag">Open Source</span>
+                  <time datetime="2023">2023</time>
+                </div>
+                <h3 id="proj-ak-title" class="project-title">aria-kit</h3>
+                <p>
+                  Headless, fully accessible UI primitives for React. Zero dependencies
+                  in the core package. Every component ships with complete ARIA patterns,
+                  keyboard navigation, and focus management out of the box.
+                </p>
+                <p>
+                  4.2k GitHub stars. Used in production by teams at Stripe, Linear,
+                  and Notion.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used" role="list">
+                  <li>TypeScript</li><li>React</li><li>Rollup</li><li>Vitest</li>
+                </ul>
+                <a href="https://github.com/alexrivera/aria-kit" class="btn btn--ghost btn--sm"
+                   rel="noopener noreferrer" target="_blank"
+                   aria-label="View aria-kit on GitHub (opens in new tab)">
+                  GitHub →
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li class="project-card project-card--full" id="terroir" data-category="ecommerce">
+            <article aria-labelledby="proj-tr-title">
+              <div class="project-visual" aria-hidden="true" style="--card-hue: 30deg;">
+                <div class="project-visual-inner">Tr</div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-tag">E-commerce</span>
+                  <time datetime="2023">2023</time>
+                </div>
+                <h3 id="proj-tr-title" class="project-title">Terroir Shop</h3>
+                <p>
+                  Boutique wine retailer reimagined with a headless Shopify + Next.js
+                  Jamstack. Lighthouse performance score went from 41 to 98 post-rebuild.
+                  Revenue per session increased 34% in the first quarter.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used" role="list">
+                  <li>Next.js</li><li>Shopify Storefront API</li><li>Sanity</li>
+                </ul>
+                <a href="https://terroir.example.com" class="btn btn--ghost btn--sm"
+                   rel="noopener noreferrer" target="_blank"
+                   aria-label="View Terroir Shop (opens in new tab)">
+                  Live site →
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li class="project-card project-card--full" id="beacon" data-category="saas">
+            <article aria-labelledby="proj-bh-title">
+              <div class="project-visual" aria-hidden="true" style="--card-hue: 270deg;">
+                <div class="project-visual-inner">Bh</div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-tag">SaaS · Health</span>
+                  <time datetime="2021">2021</time>
+                </div>
+                <h3 id="proj-bh-title" class="project-title">Beacon Health Platform</h3>
+                <p>
+                  Patient-facing mental health intake and scheduling portal used by
+                  hospital networks across 12 states. Section 508 compliant.
+                  Built with the NVDA, JAWS, and VoiceOver screen readers in the testing suite.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used" role="list">
+                  <li>React</li><li>GraphQL</li><li>AWS Lambda</li><li>HIPAA-compliant infra</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="year"></span> Alex Rivera. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <ul role="list" class="footer-nav">
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://github.com/alexrivera" rel="noopener noreferrer" target="_blank" aria-label="GitHub profile (opens in new tab)">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/alexrivera" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn profile (opens in new tab)">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
